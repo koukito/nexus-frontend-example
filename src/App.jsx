@@ -32,6 +32,20 @@ function App() {
     .catch(err => console.error("Failed to add todo:", err))
   }
 
+  const deleteTodo = (id) => {
+    fetch(`http://localhost:3001/api/todos/${id}`, {
+      method: 'DELETE'
+    })
+    .then(res => {
+      if (res.ok) {
+        setTodos(todos.filter(todo => todo.id !== id))
+      } else {
+        console.error("Failed to delete todo")
+      }
+    })
+    .catch(err => console.error("Failed to delete todo:", err))
+  }
+
   return (
     <div className="app">
       <h1>Example Todo List</h1>
@@ -46,7 +60,15 @@ function App() {
       </form>
       <ul>
         {todos.map(todo => (
-          <li key={todo.id}>{todo.text}</li>
+          <li key={todo.id}>
+            <span>{todo.text}</span>
+            <button
+              onClick={() => deleteTodo(todo.id)}
+              className="delete-btn"
+            >
+              Delete
+            </button>
+          </li>
         ))}
       </ul>
     </div>
