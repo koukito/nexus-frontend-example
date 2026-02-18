@@ -1,0 +1,51 @@
+/* Light Theme (Default) */
+:root {
+  /* Background and Text Colors */
+  --background-color: #ffffff;
+  --text-color: #213547;
+
+  /* Primary and Secondary Colors */
+  --primary-color: #646cff;
+  --primary-hover-color: #535bf2;
+
+  /* Component Colors */
+  --button-background: #f9f9f9;
+  --button-border-hover: #646cff;
+  --link-color: #646cff;
+  --link-hover-color: #747bff;
+
+  /* List and Card Colors */
+  --list-item-background: #f9f9f9;
+  --list-item-border: #ddd;
+
+  /* Accent and Supporting Colors */
+  --accent-color: #007bff;
+  --secondary-color: #6c757d;
+}
+
+/* Dark Theme */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Background and Text Colors */
+    --background-color: #242424;
+    --text-color: rgba(255, 255, 255, 0.87);
+
+    /* Primary and Secondary Colors */
+    --primary-color: #646cff;
+    --primary-hover-color: #5bc0de;
+
+    /* Component Colors */
+    --button-background: #1a1a1a;
+    --button-border-hover: #646cff;
+    --link-color: #646cff;
+    --link-hover-color: #5bc0de;
+
+    /* List and Card Colors */
+    --list-item-background: #333333;
+    --list-item-border: #555555;
+
+    /* Accent and Supporting Colors */
+    --accent-color: #5bc0de;
+    --secondary-color: #868e96;
+  }
+}
